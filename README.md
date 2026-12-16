@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="https://damisoft.ch/wp-content/uploads/2026/06/damitv-original-android-handy-smartphone-iptv-damisoft-2026-icon-logo.jpg" alt="DamiTV Android App – Official Damisoft Groupe Logo" width="220">
+
+
 # 📺 DamiTV for Android
 
 ### Free Television Streaming by Damisoft Groupe
