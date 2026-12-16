@@ -142,6 +142,20 @@ to verify file integrity.
 
 ---
 
+## 📱 App Screenshot
+
+Experience DamiTV on your Android smartphone or tablet. Enjoy freely available television streams with a simple and user-friendly interface.
+
+<p align="center">
+  <img src="https://damisoft.ch/wp-content/uploads/2026/07/damitv-android-app-screen-shot-iptv-damisoft-original-2026-1.jpg" width="300" alt="DamiTV Android IPTV Streaming App Screenshot by Damisoft Groupe">
+</p>
+
+<p align="center">
+  <em>DamiTV for Android – Watch TV. Anywhere. Anytime.</em>
+</p>
+
+---
+
 ## 🛠️ Installation
 
 1. Open the official GitHub Releases page.
