@@ -15,6 +15,11 @@
 ![Price](https://img.shields.io/badge/Price-Free-228B22?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Android-333333?style=for-the-badge)
 
+![Downloads](https://img.shields.io/github/downloads/damisoft-ch/DamiTV/total?style=for-the-badge&color=228B22)
+![Latest Release](https://img.shields.io/github/v/release/damisoft-ch/DamiTV?style=for-the-badge&color=0088cc)
+![Stars](https://img.shields.io/github/stars/damisoft-ch/DamiTV?style=for-the-badge&color=orange)
+![Last Update](https://img.shields.io/github/last-commit/damisoft-ch/DamiTV?style=for-the-badge)
+
 [![Download](https://img.shields.io/badge/DOWNLOAD-DamiTV_APK-0088cc?style=for-the-badge&logo=android&logoColor=white)](https://github.com/damisoft-ch/DamiTV/releases)
 
 [![Website](https://img.shields.io/badge/Website-damisoft.ch-181717?style=for-the-badge)](https://damisoft.ch)
